@@ -13,6 +13,8 @@ React Native app, which reaches about 3 million users. I also build AI tooling f
   and transfer planning, tested by replaying past seasons. Python, SciPy, Streamlit.
 - **[dev-proxy](https://github.com/seanowenhayes/dev-proxy)**: see any app's HTTP and HTTPS
   traffic in Chrome DevTools, or let an AI agent read it over MCP. TypeScript, Node.js.
+- **[prawn-wire](https://github.com/seanowenhayes/prawn-wire)**: a Rust take on the same idea,
+  a streaming proxy that decrypts HTTPS and reports it to Chrome DevTools. Tokio, hyper, rustls.
 - **[BPBuddy](https://github.com/seanowenhayes/BPBuddy)**: an iOS app for tracking blood
   pressure. Swift, SwiftUI.
 
