@@ -13,8 +13,6 @@ React Native app, which reaches about 3 million users. I also build AI tooling f
   and transfer planning, tested by replaying past seasons. Python, SciPy, Streamlit.
 - **[dev-proxy](https://github.com/seanowenhayes/dev-proxy)**: see any app's HTTP and HTTPS
   traffic in Chrome DevTools, or let an AI agent read it over MCP. TypeScript, Node.js.
-- **[prawn-wire](https://github.com/seanowenhayes/prawn-wire)**: a Rust take on the same idea,
-  a streaming proxy that decrypts HTTPS and reports it to Chrome DevTools. Tokio, hyper, rustls.
 - **[urinium](https://github.com/seanowenhayes/urinium)**: a toilet-themed remake of a C64
   shooter, with its own sound synth. [Play it in your browser](https://seanowenhayes.github.io/urinium/).
   Rust, WebAssembly.
